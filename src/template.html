@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <script src="https://ttokjaetv.github.io/member-lock.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <link rel="icon" href="/favicon.ico">
 <title>ISA 만기 전략 계산기 · 똑재TV</title>
 <meta name="description" content="ISA 의무가입기간(3년)을 채울 때마다 연금저축으로 옮길까, 그냥 계속 둘까? 세후 자산을 연차별로 비교하는 계산기">
@@ -270,7 +271,7 @@
     .chips { grid-template-columns: 1fr 1fr; gap: 10px; }
     #mode-chips, #acct-chips, #d-dest-chips, #d-gen-chips { grid-template-columns: 1fr; }
     .tax-grid .chips { grid-template-columns: 1fr 1fr; }
-    .tax-grid .chips.three { grid-template-columns: 1fr 1fr 1fr; }
+    .tax-grid .chips.three { grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); }
     .chips { padding: 8px; border-radius: 16px; gap: 8px; }
     .tax-grid .chips, .tax-grid .chips:not(.three) { width: 100%; }
     .chip { padding-right: 48px; }
